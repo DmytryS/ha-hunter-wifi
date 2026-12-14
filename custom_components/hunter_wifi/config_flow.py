@@ -62,7 +62,6 @@ class HunterWifiConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
     """Hunter WiFi config flow."""
 
     VERSION = 1
-    CONNECTION_CLASS = config_entries.CONN_CLASS_LOCAL_POLL
 
     @staticmethod
     def async_get_options_flow(
